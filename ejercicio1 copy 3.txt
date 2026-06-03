@@ -1,0 +1,19 @@
+//  1. solicite al usuario un numero entero y determine si es par o impar
+//2.solicite una nota  entre 0 y 100 e indique, excelente= 90 a 100, bueno = 70 a 59, malo= 0 a 69
+//3.solicite numeros al usuario y acumulados  en  una suma ( ciclos)
+// 4. escriba numeros inpares del 1 al 55.
+//5. escriba los numoero pares del 2 hasta el 20, y sumelos.
+
+Algoritmo ejercicio1
+	definir numero1 Como Entero
+	escribir "digite un numero:"
+	leer numero1
+
+	
+	Si numero1 mod 2 = 0 y numero1 > 10 Entonces
+		escribir "el numero es par y mayor que "
+	SiNo
+		escribir "no cumple la condicio"
+	Fin Si
+
+FinAlgoritmo

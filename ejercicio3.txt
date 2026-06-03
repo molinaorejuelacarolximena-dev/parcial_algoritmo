@@ -1,0 +1,14 @@
+//.solicite numeros al usuario y acumulados  en  una suma ( ciclos)
+
+Algoritmo ejercicio 3
+	definir numero suma Como Real
+	suma = 0
+	Repetir
+		escribir "digite un numero"
+		leer numero
+		si numero > = 0 Entonces
+			suma =  suma + numero
+		FinSi
+	Hasta Que  numero < 0
+	escribir "la suma es:", suma
+FinAlgoritmo

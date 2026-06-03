@@ -1,0 +1,16 @@
+//2.solicite una nota  entre 0 y 100 e indique, excelente= 90 a 100, bueno = 70 a 59, malo= 0 a 69
+Algoritmo ejercicio2
+	definir nota Como Real
+	escribir "digite una nota  de 1 al 100:"
+	leer nota
+	si nota < 90
+		
+	FinSi
+	si nota < 70  
+		si nota < 69
+			escribir "execelte"
+			escribir "bueno"
+			escribir "malo"
+		FinSi
+FinSi
+FinAlgoritmo
